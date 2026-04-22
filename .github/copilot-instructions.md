@@ -1,0 +1,4 @@
+- [x] Project scaffolded with Next.js, TypeScript, and Tailwind.
+- [x] Implement Wathiqa dashboard, localization, theme toggle, mock data, and role-based access.
+- [x] Verify the app builds and runs.
+- [x] Update README with instructions and feature summary.
